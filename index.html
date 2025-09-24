@@ -13,44 +13,42 @@
            
            
         }
-       nav{
-           flex-direction: row;
-            padding:10px;
-            font-size: 25px;
-            margin:10px;
+       nav {display:flex;
+        flex-direction: row;
+            font-size: 20px;
             justify-content: center;
-            align-items:center;
+             background-color: rgba(255, 83, 2);
+            color:beige;
+            margin-top:0;
+            
             
         }
-        @media screen and (max-width:767px)
-        {
-            
-            header{
-                text-align: center;
-
-
-            }
-            nav{
-                margin-top:10;
-                flex-direction:column;
-            }
-            .division2{
-                display:flex;
-                flex-direction: row;
-               
-            }
-        }
-a{
-            text-decoration: none;
-            color:antiquewhite;
-            padding:20px;
-        }
-.division2{
+        .division2{
             background-color: rgb(243, 178, 147);
             color:black;
             display: flex;
             flex-direction: row;
         }
+        a{
+            text-decoration: none;
+            color:antiquewhite;
+            padding:20px;
+        }
+
+        @media screen and (max-width:767px)
+        {
+        nav {
+               
+                flex-direction:column;
+            }
+            .division2{
+            
+                flex-direction:column;
+                align-items: center;
+               
+            }
+        }
+
         
         #adv{
             margin:20px;
@@ -126,13 +124,14 @@ h2{
 <body>
     <header>
         <img src="logo.png"alt="swiggy logo" >
+        </header>
         <nav>
             <a href="#">HOME </a>
             <a  href="#">MENU </a>
             <a  href="#">CONTACT </a>
                <a  href="#">USER </a>
         </nav>
-    </header>
+
     <div class="division2">
         <div id="advt"><H1>Delicious Food, Delivered Fast</H1>
              <p>Order your favorite meals and get them delivered right<br> to your doorsteps in minutes.</p>
