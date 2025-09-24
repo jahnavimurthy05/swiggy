@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>ORDER YOUR FOOD</title>
+    <style>
+        header{
+            background-color: rgba(255, 83, 2);
+            color:beige;
+           display: flex;
+           flex-direction: row;
+           
+           
+           
+        }
+       nav{
+           flex-direction: row;
+            padding:10px;
+            font-size: 25px;
+            margin:10px;
+            justify-content: center;
+            align-items:center;
+            
+        }
+        @media screen and (max-width:767px)
+        {
+            
+            header{
+                text-align: center;
+
+
+            }
+            nav{
+                margin-top:10;
+                flex-direction:column;
+            }
+            .division2{
+                display:flex;
+                flex-direction: row;
+               
+            }
+        }
+a{
+            text-decoration: none;
+            color:antiquewhite;
+            padding:20px;
+        }
+.division2{
+            background-color: rgb(243, 178, 147);
+            color:black;
+            display: flex;
+            flex-direction: row;
+        }
+        
+        #adv{
+            margin:20px;
+            max-width:30%;
+            margin:20px;
+}
+        #advt{
+         font-size: 25px;
+         padding:10px;
+         margin:10px;
+         text-align: center;
+        flex-shrink: 1;
+        flex-grow: 1;
+    
+}
+        #order{
+color:beige;
+background-color: rgba(255, 83, 2);
+border:1px solid black;
+box-shadow: 2px 3px 3px grey;
+border-radius: 30px;
+width:200px;
+height:50px;
+font-size: 20px;
+
+}
+h2{
+    text-align: center;
+    font-size:30px;
+    padding:10px;
+   
+}
+ .division3{
+            background-color:  rgb(243, 178, 147);
+            color:black;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            margin-top:10px;
+        }
+        #food1,#food2,#food3,#food4{
+            padding:20px;
+            margin:20px;
+            background-color: rgb(57, 56, 56);
+            color:beige;
+          text-align: center;
+          box-shadow: 2px 3px 3px black;
+          border:1px solid rgb(67, 67, 67);
+          border-radius: 8px;
+          flex-shrink:1;
+                }
+        footer{
+            background-color: black;
+            color:rgba(255, 83, 2);
+            text-shadow: 1px 2px 5px rgba(244, 192, 168,80%);
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 18px;
+             justify-content:space-evenly;
+            align-items: center;
+        }
+      
+        #c1,#c2,#c3{
+            font-size: 18px;
+            margin:0px;
+            padding:10px;
+            margin-right:80px;
+            margin-left:10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.png"alt="swiggy logo" >
+        <nav>
+            <a href="#">HOME </a>
+            <a  href="#">MENU </a>
+            <a  href="#">CONTACT </a>
+               <a  href="#">USER </a>
+        </nav>
+    </header>
+    <div class="division2">
+        <div id="advt"><H1>Delicious Food, Delivered Fast</H1>
+             <p>Order your favorite meals and get them delivered right<br> to your doorsteps in minutes.</p>
+             <button id="order">Order Now</button>
+        </div>
+            <img src="adv1.jpg" alt="advertizement" id="adv"> 
+    </div>
+     <h2>Our Popular Dishes</h2>
+    <div class="division3">
+        <div id="food1">
+            <img src="pic1.jpg" alt="dish1" width="250px" height="200px" style="border:2px solid white">
+            <h3>Pizza<br>₹249</h3>
+        </div>
+         <div id="food2">
+            <img src="pic2.jpg" alt="dish2" width="250px" height="200px" style="border:2px solid white">
+            <h3>Naan With Panner Curry<br>₹455</h3>
+        </div>
+         <div id="food3">
+            <img src="pic3.jpg" alt="dish3" width="250px" height="200px" style="border:2px solid white">
+            <h3>Fried Rice<br>₹199</h3>
+        </div>
+         <div id="food4">
+            <img src="pic4.jpg" alt="dish4" width="250px" height="200px" style="border:2px solid white">
+            <h3>Sweets<br>₹399</h3>
+        </div>
+    </div>
+    <footer>
+        <div id="c1">
+           <h1>About Us:</h1>
+           <p>We deliver delicious food to your doorsteps quickly <br>safely and freash.</p>
+    </div>
+    <div id="c2">
+           <h1>Contact Us:</h1>
+           <p>Email:support@gmail.com</p>
+    </div>
+    <div id="c3">
+           <h1>Follow Us:</h1>
+           <p>Instagram | Facebook | Twitter</p>
+    </div>
+    </footer>
+</body>
+</html>
